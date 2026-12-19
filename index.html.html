@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Computación · Liceo Canadiense</title>
+<style>
+:root{--f:#faf7f2;--t:#fff;--x:#2b241d;--s:#8a7d6d;--l:#e8e0d4;--a:#c2410c;--as:#fdf0e4;--v:#4d7c0f}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--f);color:var(--x);line-height:1.5;padding-bottom:90px;min-height:100vh}
+.c{max-width:640px;margin:0 auto;padding:0 18px}
+header{padding:34px 0 22px;border-bottom:1px solid var(--l);margin-bottom:26px}
+.et{display:inline-block;font-size:.68rem;letter-spacing:1.6px;text-transform:uppercase;color:var(--a);font-weight:700;margin-bottom:10px}
+header h1{font-size:1.85rem;font-weight:800;letter-spacing:-.8px;line-height:1.15;margin-bottom:8px}
+header p{color:var(--s);font-size:.92rem}
+.sc{display:none;animation:ap .25s ease}
+.sc.ac{display:block}
+@keyframes ap{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+.tj{background:var(--t);border:1px solid var(--l);border-radius:16px;padding:20px;margin-bottom:14px}
+.tj h2{font-size:.72rem;text-transform:uppercase;letter-spacing:1.4px;color:var(--s);font-weight:700;margin-bottom:14px}
+label{display:block;font-size:.78rem;font-weight:600;color:var(--s);margin-bottom:6px;margin-top:12px}
+label:first-of-type{margin-top:0}
+input,select{width:100%;background:var(--f);border:1px solid var(--l);border-radius:11px;padding:13px 14px;font-size:.95rem;font-family:inherit;color:var(--x);outline:none}
+input:focus,select:focus{border-color:var(--a);box-shadow:0 0 0 3px rgba(194,65,12,.1)}
+button{font-family:inherit;cursor:pointer;border:none;border-radius:12px;font-weight:700;font-size:.95rem}
+button:active{transform:scale(.975)}
+.bp{width:100%;margin-top:18px;padding:15px;background:linear-gradient(135deg,#c2410c,#ea580c);color:#fff;box-shadow:0 4px 14px rgba(194,65,12,.25)}
+.it{display:flex;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--l)}
+.it:last-child{border-bottom:none}
+.fc{flex:0 0 52px;text-align:center;background:var(--as);border-radius:10px;padding:6px 0}
+.fc .d{font-size:1.15rem;font-weight:800;color:var(--a);line-height:1}
+.fc .m{font-size:.6rem;text-transform:uppercase;letter-spacing:.8px;color:var(--a);font-weight:700}
+.ii{flex:1;min-width:0}
+.ii .ti{font-weight:600;font-size:.94rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ii .ma{font-size:.75rem;color:var(--s);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bb{background:transparent;color:#c0b5a5;font-size:1.1rem;padding:6px 8px;line-height:1}
+.va{text-align:center;color:var(--s);font-size:.88rem;padding:26px 0}
+.lk{display:block;padding:14px;background:var(--f);border:1px solid var(--l);border-radius:12px;margin-bottom:10px;text-decoration:none;color:var(--x);transition:border-color .15s,transform .12s}
+.lk:hover{border-color:var(--a);transform:translateX(3px)}
+.lk .lt{font-weight:700;font-size:.94rem;margin-bottom:3px;color:var(--a)}
+.lk .ld{font-size:.78rem;color:var(--s)}
+.qq{background:var(--t);border:1px solid var(--l);border-radius:14px;padding:16px;margin-bottom:12px}
+.qq .qn{font-size:.7rem;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:var(--a);margin-bottom:6px}
+.qq .qp{font-size:.95rem;font-weight:600;margin-bottom:12px}
+.op2{display:block;width:100%;text-align:left;background:var(--f);border:1px solid var(--l);border-radius:11px;padding:12px 14px;margin-bottom:8px;font-size:.9rem;font-weight:600;color:var(--x)}
+.op2.ok{background:#ecfccb;border-color:#84cc16;color:#3f6212}
+.op2.no{background:#fee2e2;border-color:#f87171;color:#991b1b}
+.res{font-size:.8rem;font-weight:700;color:var(--v);margin-top:6px}
+.res.mal{color:#b91c1c}
+nav{position:fixed;bottom:0;left:0;right:0;width:100%;max-width:100vw;overflow:hidden;background:rgba(255,255,255,.94);border-top:1px solid var(--l);display:flex;padding:8px 0 max(8px,env(safe-area-inset-bottom));z-index:100}
+nav button{flex:1 1 0;min-width:0;background:transparent;color:var(--s);padding:8px 2px;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:.6rem;font-weight:700;border-radius:10px;white-space:nowrap;overflow:hidden}
+nav button .ic{font-size:1.25rem;line-height:1}
+nav button.act{color:var(--a)}
+footer{text-align:center;color:#b8ac9c;font-size:.72rem;padding:26px 0 10px}
+</style>
+</head>
+<body>
+<div id="lock" style="position:fixed;inset:0;background:#faf6f0;display:flex;align-items:center;justify-content:center;z-index:999;padding:20px">
+  <div style="background:#fff;border:1px solid #e7e0d5;border-radius:20px;padding:26px;max-width:360px;width:100%;text-align:center">
+    <h2 style="margin:0 0 6px;font-weight:800">Computación</h2>
+    <p style="margin:0 0 16px;font-size:.85rem;color:#8a8175">Escribe la contraseña</p>
+    <input id="clave" type="password" placeholder="Contraseña" style="width:100%;padding:13px;border:1px solid #e7e0d5;border-radius:11px;font-size:1rem;box-sizing:border-box">
+    <button onclick="entrar()" style="width:100%;margin-top:14px;padding:14px;border:0;border-radius:11px;background:#c2410c;color:#fff;font-size:1rem;font-weight:700;cursor:pointer">Entrar</button>
+    <div id="err" style="color:#b91c1c;font-size:.8rem;font-weight:700;margin-top:10px;min-height:18px"></div>
+  </div>
+</div>
+<script>
+var CLAVE="ciclo2027";
+function entrar(){
+  var v=document.getElementById("clave").value.trim();
+  if(v===CLAVE){
+    document.getElementById("lock").style.display="none";
+    try{dibujar();cambiar();quiz();}catch(e){}
+  }else{
+    document.getElementById("err").textContent="Contraseña incorrecta";
+  }
+}
+document.getElementById("clave").addEventListener("keydown",function(e){if(e.key==="Enter")entrar();});
+</script>
+
+
+<div class="c">
+  <header>
+    <span class="et">Liceo Canadiense · 4to Bachillerato</span>
+    <h1>Computación</h1>
+    <p>Estudias cuarto bachillerato en computación y aquí generas tu repaso en un solo lugar.</p>
+  </header>
+
+  <section id="s0" class="sc ac">
+    <div class="tj">
+      <h2>Qué puedes hacer aquí</h2>
+      <div class="it"><div class="fc"><div class="d">📅</div></div><div class="ii"><div class="ti">Agendar tareas y exámenes</div><div class="ma">Solo la materia y la fecha.</div></div></div>
+      <div class="it"><div class="fc"><div class="d">📚</div></div><div class="ii"><div class="ti">Repasar por materia</div><div class="ma">Links a los temas de cada clase.</div></div></div>
+      <div class="it"><div class="fc"><div class="d">📝</div></div><div class="ii"><div class="ti">Practicar con preguntas</div><div class="ma">5 preguntas por cada materia.</div></div></div>
+    </div>
+    <div class="tj">
+      <h2>Hecho por</h2>
+      <p style="font-size:.95rem">Emilio Pinzón · 4to Bachillerato en Computación</p>
+    </div>
+  </section>
+
+  <section id="s1" class="sc">
+    <div class="tj">
+      <h2>Buscar por fecha</h2>
+      <input id="bf" type="date">
+      <button class="bp" onclick="buscar()">Buscar</button>
+      <div id="rb"></div>
+    </div>
+    <div class="tj">
+      <h2>Agregar actividad</h2>
+      <label for="ma">Materia</label>
+      <select id="ma"></select>
+      <label for="ac">¿Qué es?</label>
+      <input id="ac" type="text" placeholder="Ej: Examen parcial" maxlength="40">
+      <label for="fe">Fecha</label>
+      <input id="fe" type="date">
+      <button class="bp" onclick="agregar()">+ Agendar</button>
+    </div>
+    <div class="tj">
+      <h2>Lo que viene</h2>
+      <div id="la"><p class="va">Todavía no has agendado nada</p></div>
+    </div>
+  </section>
+
+  <section id="s2" class="sc">
+    <div class="tj">
+      <h2>Elige una materia</h2>
+      <select id="mr2" onchange="cambiar()"></select>
+    </div>
+    <div class="tj">
+      <h2>Temas y recursos</h2>
+      <div id="op"><p class="va">Elige una materia arriba</p></div>
+    </div>
+  </section>
+
+  <section id="s3" class="sc">
+    <div class="tj">
+      <h2>Elige una materia</h2>
+      <select id="mq" onchange="quiz()"></select>
+    </div>
+    <div id="qz"></div>
+  </section>
+
+  <footer>Emilio Pinzón · Liceo Canadiense · 2027</footer>
+</div>
+
+<nav>
+  <button class="act" onclick="sec(0,this)"><span class="ic">🏠</span><span>Inicio</span></button>
+  <button onclick="sec(1,this)"><span class="ic">📅</span><span>Agenda</span></button>
+  <button onclick="sec(2,this)"><span class="ic">📚</span><span>Repaso</span></button>
+  <button onclick="sec(3,this)"><span class="ic">📝</span><span>Preguntas</span></button>
+</nav>
+
+<script>
+var MAT=["Comunicación y Literatura","Lectura y Ortocaligrafía","Contabilidad I","Inglés","Educación Física","Estadística","Física Fundamental","Lógica Matemática","Matemática","Estudios Sociales","Computación","Programación","Sistema e Instalación de Software","Técnico en Diseño Web y Aplicaciones Móviles"];
+var MES=["ENE","FEB","MAR","ABR","MAY","JUN","JUL","AGO","SEP","OCT","NOV","DIC"];
+for(var i=0;i<MAT.length;i++){
+  document.getElementById("ma").innerHTML+="<option>"+MAT[i]+"</option>";
+  document.getElementById("mr2").innerHTML+="<option value='"+i+"'>"+MAT[i]+"</option>";
+  document.getElementById("mq").innerHTML+="<option value='"+i+"'>"+MAT[i]+"</option>";
+}
+var act=JSON.parse(localStorage.getItem("lc_a")||"[]");
+function guardar(){localStorage.setItem("lc_a",JSON.stringify(act));}
+function agregar(){
+  var m=document.getElementById("ma").value,a=document.getElementById("ac").value.trim(),f=document.getElementById("fe").value;
+  if(a===""){alert("Escribe qué es la actividad");return;}
+  if(f===""){alert("Elige una fecha");return;}
+  act.push({m:m,a:a,f:f});guardar();dibujar();
+  document.getElementById("ac").value="";document.getElementById("fe").value="";
+}
+function borrar(i){act.splice(i,1);guardar();dibujar();}
+function fila(o,i){
+  var p=o.f.split("-");
+  return '<div class="it"><div class="fc"><div class="d">'+p[2]+'</div><div class="m">'+MES[parseInt(p[1])-1]+'</div></div><div class="ii"><div class="ti">'+o.a+'</div><div class="ma">'+o.m+'</div></div><button class="bb" onclick="borrar('+i+')">✕</button></div>';
+}
+function dibujar(){
+  var l=document.getElementById("la");
+  if(act.length===0){l.innerHTML='<p class="va">Todavía no has agendado nada</p>';return;}
+  var o=act.map(function(x,i){return{m:x.m,a:x.a,f:x.f,i:i};}).sort(function(a,b){return a.f.localeCompare(b.f);});
+  l.innerHTML=o.map(function(x){return fila(x,x.i);}).join("");
+}
+function buscar(){
+  var f=document.getElementById("bf").value,c=document.getElementById("rb");
+  if(f===""){c.innerHTML='<p class="va">Elige una fecha</p>';return;}
+  var o=act.map(function(x,i){return{m:x.m,a:x.a,f:x.f,i:i};}).filter(function(x){return x.f===f;});
+  c.innerHTML=o.length===0?'<p class="va">No hay nada para esa fecha</p>':o.map(function(x){return fila(x,x.i);}).join("");
+}
+function sec(n,b){
+  for(var i=0;i<4;i++)document.getElementById("s"+i).classList.remove("ac");
+  document.getElementById("s"+n).classList.add("ac");
+  var bs=document.querySelectorAll("nav button");
+  for(var j=0;j<bs.length;j++)bs[j].classList.remove("act");
+  b.classList.add("act");
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+var W="https://es.wikipedia.org/wiki/";
+var TEMAS={
+0:[{t:"Géneros literarios",d:"Narrativo, lírico y dramático",u:W+"G%C3%A9nero_literario"},{t:"Texto narrativo",d:"Narración, personajes y trama",u:W+"Narraci%C3%B3n"},{t:"Figuras literarias",d:"Metáfora, símil, hipérbole",u:W+"Figura_literaria"},{t:"Ortografía y gramática",d:"Reglas básicas del español",u:W+"Ortograf%C3%ADa_del_espa%C3%B1ol"},{t:"Comprensión lectora",d:"Ideas principales y secundarias",u:W+"Comprensi%C3%B3n_lectora"}],
+1:[{t:"Uso de la B y V",d:"Reglas y ejemplos",u:W+"Ortograf%C3%ADa_del_espa%C3%B1ol"},{t:"Uso de la C, S y Z",d:"Cuándo va cada una",u:W+"Ortograf%C3%ADa_del_espa%C3%B1ol"},{t:"Acentuación",d:"Agudas, graves y esdrújulas",u:W+"Acento_ortogr%C3%A1fico"},{t:"Signos de puntuación",d:"Coma, punto y coma, punto",u:W+"Signo_de_puntuaci%C3%B3n"},{t:"Mayúsculas",d:"Cuándo se usan",u:W+"May%C3%BAscula"}],
+2:[{t:"La contabilidad",d:"Qué es y para qué sirve",u:W+"Contabilidad"},{t:"Activo, pasivo y capital",d:"Ecuación contable",u:W+"Activo_(contabilidad)"},{t:"La partida doble",d:"Cargo y abono",u:W+"Partida_doble"},{t:"Libro diario y mayor",d:"Registro de operaciones",u:W+"Libro_diario"},{t:"Balance general",d:"Estados financieros",u:W+"Balance_general"}],
+3:[{t:"Present Simple",d:"Afirmativo, negativo, preguntas",u:"https://www.ego4u.com/en/cram-up/grammar/simple-present"},{t:"Past Simple",d:"Verbos regulares e irregulares",u:"https://www.ego4u.com/en/cram-up/grammar/simple-past"},{t:"Verbo To Be",d:"Am, is, are",u:"https://www.ego4u.com/en/cram-up/grammar/to-be"},{t:"Vocabulario básico",d:"Palabras de uso diario",u:"https://www.englishclub.com/vocabulary/"},{t:"Plurales",d:"Reglas para formar plural",u:"https://www.englishclub.com/grammar/nouns-plural.htm"}],
+4:[{t:"Básquetbol",d:"Reglas y fundamentos",u:W+"Baloncesto"},{t:"Fútbol",d:"Reglas y posiciones",u:W+"F%C3%BAtbol"},{t:"Voleibol",d:"Reglas básicas",u:W+"Voleibol"},{t:"Calentamiento",d:"Ejercicios de preparación",u:W+"Calentamiento_(deporte)"},{t:"Atletismo",d:"Carreras, saltos y lanzamientos",u:W+"Atletismo"}],
+5:[{t:"Media, mediana y moda",d:"Medidas de tendencia central",u:W+"Medidas_de_tendencia_central"},{t:"Probabilidad",d:"Conceptos básicos",u:W+"Probabilidad"},{t:"Gráficas estadísticas",d:"Barras, líneas, pastel",u:W+"Diagrama_de_barras"},{t:"Dispersión",d:"Varianza y desviación estándar",u:W+"Desviaci%C3%B3n_est%C3%A1ndar"},{t:"Población y muestra",d:"Conceptos de estadística",u:W+"Estad%C3%ADstica"}],
+6:[{t:"Cinemática",d:"Velocidad y aceleración",u:W+"Cinem%C3%A1tica"},{t:"Leyes de Newton",d:"Fuerza y movimiento",u:W+"Leyes_de_Newton"},{t:"Energía y trabajo",d:"Tipos de energía",u:W+"Energ%C3%ADa"},{t:"Gravedad",d:"Caída libre",u:W+"Gravedad"},{t:"Unidades del SI",d:"Sistema Internacional",u:W+"Sistema_Internacional_de_Unidades"}],
+7:[{t:"Proposiciones",d:"Verdadero o falso",u:W+"Proposici%C3%B3n"},{t:"Conectores lógicos",d:"Y, o, no, si... entonces",u:W+"Conectiva_l%C3%B3gica"},{t:"Tablas de verdad",d:"Cómo construirlas",u:W+"Tabla_de_verdad"},{t:"Silogismos",d:"Razonamiento deductivo",u:W+"Silogismo"},{t:"Conjuntos",d:"Unión e intersección",u:W+"Conjunto"}],
+8:[{t:"Operaciones básicas",d:"Suma, resta, multiplicación",u:W+"Aritm%C3%A9tica"},{t:"Fracciones",d:"Suma y resta de fracciones",u:W+"Fracci%C3%B3n"},{t:"Potencias y raíces",d:"Leyes de exponentes",u:W+"Potenciaci%C3%B3n"},{t:"Ecuaciones",d:"Primer grado",u:W+"Ecuaci%C3%B3n_de_primer_grado"},{t:"Geometría",d:"Perímetro y área",u:W+"Geometr%C3%ADa"}],
+9:[{t:"Independencia de Guatemala",d:"Historia del país",u:W+"Independencia_de_Guatemala"},{t:"Historia de Guatemala",d:"Épocas principales",u:W+"Historia_de_Guatemala"},{t:"Cultura maya",d:"Civilización mesoamericana",u:W+"Civilizaci%C3%B3n_maya"},{t:"Democracia",d:"Gobierno del pueblo",u:W+"Democracia"},{t:"Geografía de Guatemala",d:"Regiones y departamentos",u:W+"Geograf%C3%ADa_de_Guatemala"}],
+10:[{t:"Hardware y software",d:"Partes de la computadora",u:W+"Hardware"},{t:"Sistemas operativos",d:"Windows, Linux, macOS",u:W+"Sistema_operativo"},{t:"Memoria RAM y disco",d:"Almacenamiento",u:W+"Memoria_RAM"},{t:"Procesador (CPU)",d:"El cerebro de la compu",u:W+"Unidad_central_de_procesamiento"},{t:"Redes e internet",d:"Cómo se conectan",u:W+"Internet"}],
+11:[{t:"¿Qué es programar?",d:"Conceptos básicos",u:W+"Programaci%C3%B3n"},{t:"Variables y tipos de datos",d:"Guardar información",u:W+"Variable_(programaci%C3%B3n)"},{t:"Condicionales (if)",d:"Tomar decisiones",u:W+"Estructura_de_control"},{t:"Bucles (for, while)",d:"Repetir código",u:W+"Bucle_(programaci%C3%B3n)"},{t:"Algoritmos",d:"Pasos para resolver",u:W+"Algoritmo"}],
+12:[{t:"Instalación de software",d:"Cómo se instala un programa",u:W+"Instalaci%C3%B3n_de_software"},{t:"Antivirus",d:"Protección",u:W+"Antivirus"},{t:"Drivers",d:"Controladores",u:W+"Controlador_de_dispositivo"},{t:"Sistemas operativos",d:"Instalación y uso",u:W+"Sistema_operativo"},{t:"Mantenimiento",d:"Limpieza y cuidado",u:W+"Mantenimiento_de_software"}],
+13:[{t:"HTML básico",d:"Estructura de una página",u:"https://developer.mozilla.org/es/docs/Learn/HTML"},{t:"CSS",d:"Diseño y estilos",u:"https://developer.mozilla.org/es/docs/Learn/CSS"},{t:"Diseño responsive",d:"Adaptar a celular",u:"https://developer.mozilla.org/es/docs/Learn/CSS/CSS_layout/Responsive_Design"},{t:"Aplicaciones móviles",d:"Qué son",u:W+"Aplicaci%C3%B3n_m%C3%B3vil"},{t:"JavaScript",d:"Interactividad",u:"https://developer.mozilla.org/es/docs/Learn/JavaScript"}]
+};
+function cambiar(){
+  var m=document.getElementById("mr2").value,t=TEMAS[m]||[];
+  var c=document.getElementById("op");
+  if(t.length===0){c.innerHTML='<p class="va">Esta materia todavía no tiene temas</p>';return;}
+  c.innerHTML=t.map(function(x){
+    return '<a class="lk" href="'+x.u+'" target="_blank" rel="noopener"><div class="lt">'+x.t+'</div><div class="ld">'+x.d+'</div></a>';
+  }).join("");
+}
+var PREG={
+0:[{p:"¿Cuál de estos es un género literario?",o:["Narrativo","Suma","Fracción"],r:0},{p:"¿Qué es una metáfora?",o:["Una comparación con 'como'","Decir algo con otro sentido","Un tipo de verbo"],r:1},{p:"El texto que cuenta hechos se llama...",o:["Narrativo","Lírico","Dramático"],r:0},{p:"La idea principal de un texto es...",o:["La más larga","Lo más importante que dice","La primera oración"],r:1},{p:"¿Qué figura es 'sus ojos son dos luceros'?",o:["Metáfora","Hipérbole","Símil"],r:0}],
+1:[{p:"¿Cuál está bien escrita?",o:["Baca","Vaca","Bacca"],r:1},{p:"'Corazón' lleva tilde porque es...",o:["Aguda","Grave","Esdrújula"],r:0},{p:"¿Cuál está bien escrita?",o:["Zapato","Sapato","Capato"],r:0},{p:"¿Qué signo separa ideas en una lista?",o:["Punto y coma","Coma","Dos puntos"],r:1},{p:"Se escribe con mayúscula...",o:["Todos los sustantivos","Nombres propios","Ninguna palabra"],r:1}],
+2:[{p:"La contabilidad sirve para...",o:["Registrar el dinero de un negocio","Dibujar","Programar"],r:0},{p:"La ecuación contable es...",o:["Activo = Pasivo + Capital","Capital = Activo + Pasivo","Pasivo = Activo + Capital"],r:0},{p:"En la partida doble cada operación tiene...",o:["Un cargo","Un cargo y un abono","Dos abonos"],r:1},{p:"El balance general muestra...",o:["Solo las ventas","La situación financiera","Los empleados"],r:1},{p:"El libro donde se registra todo primero es...",o:["El mayor","El diario","El balance"],r:1}],
+3:[{p:"¿Cuál es el presente simple de 'she ___ (go)'?",o:["go","goes","going"],r:1},{p:"El pasado de 'eat' es...",o:["eated","ate","eaten"],r:1},{p:"El verbo To Be en 'I ___' es...",o:["am","is","are"],r:0},{p:"El plural de 'child' es...",o:["childs","children","childes"],r:1},{p:"¿Cómo se dice 'libro' en inglés?",o:["Book","Table","Pen"],r:0}],
+4:[{p:"¿Cuántos jugadores tiene un equipo de básquetbol en cancha?",o:["5","6","7"],r:0},{p:"¿Cuántos jugadores tiene un equipo de fútbol en cancha?",o:["9","11","12"],r:1},{p:"En voleibol, ¿cuántos toques puede dar un equipo?",o:["2","3","4"],r:1},{p:"Antes de hacer deporte hay que...",o:["Calentar","Comer mucho","Dormir"],r:0},{p:"El atletismo incluye...",o:["Solo carreras","Carreras, saltos y lanzamientos","Solo saltos"],r:1}],
+5:[{p:"La media se calcula...",o:["Sumando y dividiendo entre el total","Escogiendo el del medio","El que más se repite"],r:0},{p:"La moda es...",o:["El valor que más se repite","El promedio","El valor del medio"],r:0},{p:"La mediana es...",o:["El promedio","El valor del centro al ordenar","El más grande"],r:1},{p:"La probabilidad de sacar cara con una moneda es...",o:["1/2","1/4","1"],r:0},{p:"Una gráfica de barras sirve para...",o:["Comparar cantidades","Escribir texto","Sumar"],r:0}],
+6:[{p:"La velocidad se calcula como...",o:["Distancia / tiempo","Tiempo / distancia","Masa x tiempo"],r:0},{p:"La primera ley de Newton habla de...",o:["La inercia","La gravedad","La energía"],r:0},{p:"La unidad de fuerza es...",o:["El joule","El newton","El watt"],r:1},{p:"La caída libre se debe a...",o:["La gravedad","El viento","La masa"],r:0},{p:"La unidad de energía en el SI es...",o:["El joule","El metro","El segundo"],r:0}],
+7:[{p:"Una proposición es una oración que...",o:["Puede ser verdadera o falsa","Es muy larga","Tiene verbo"],r:0},{p:"El conector 'y' en lógica se llama...",o:["Disyunción","Conjunción","Negación"],r:1},{p:"Una tabla de verdad muestra...",o:["Todos los casos posibles","Solo el resultado final","Los números"],r:0},{p:"Un silogismo tiene...",o:["Dos premisas y una conclusión","Tres conclusiones","Una premisa"],r:0},{p:"La unión de conjuntos se escribe...",o:["A ∩ B","A ∪ B","A - B"],r:1}],
+8:[{p:"¿Cuánto es 7 x 8?",o:["54","56","64"],r:1},{p:"¿Cuánto es 1/2 + 1/4?",o:["2/6","3/4","1/6"],r:1},{p:"¿Cuánto es 2³?",o:["6","8","9"],r:1},{p:"En 3x + 2 = 11, ¿cuánto vale x?",o:["3","4","9"],r:0},{p:"El área de un rectángulo de 4 x 5 es...",o:["9","18","20"],r:2}],
+9:[{p:"Guatemala se independizó en...",o:["1821","1776","1900"],r:0},{p:"La civilización maya se desarrolló en...",o:["Mesoamérica","Europa","África"],r:0},{p:"La democracia es el gobierno...",o:["De un solo rey","Del pueblo","De los militares"],r:1},{p:"La capital de Guatemala es...",o:["Quetzaltenango","Ciudad de Guatemala","Antigua"],r:1},{p:"¿Cuántos departamentos tiene Guatemala?",o:["18","22","25"],r:1}],
+10:[{p:"El hardware es...",o:["La parte física","Los programas","El internet"],r:0},{p:"El software es...",o:["La parte física","Los programas","El monitor"],r:1},{p:"¿Cuál es un sistema operativo?",o:["Windows","Word","Chrome"],r:0},{p:"La memoria que se borra al apagar la compu es...",o:["El disco duro","La RAM","El USB"],r:1},{p:"La CPU es...",o:["El cerebro de la computadora","La pantalla","El teclado"],r:0}],
+11:[{p:"Una variable sirve para...",o:["Guardar un valor","Borrar el código","Dibujar"],r:0},{p:"Un condicional (if) sirve para...",o:["Repetir","Tomar decisiones","Guardar"],r:1},{p:"Un bucle (for, while) sirve para...",o:["Repetir código","Sumar","Imprimir"],r:0},{p:"Un algoritmo es...",o:["Un paso a paso para resolver algo","Un programa grande","Una variable"],r:0},{p:"¿Cuál es un tipo de dato?",o:["Número","Pantalla","Teclado"],r:0}],
+12:[{p:"Un antivirus sirve para...",o:["Proteger de virus","Hacer tareas","Instalar juegos"],r:0},{p:"Un driver es...",o:["Un controlador de dispositivo","Un virus","Un programa de texto"],r:0},{p:"Antes de instalar un sistema operativo se debe...",o:["Respaldar los archivos","Borrar todo sin copia","Nada"],r:0},{p:"El mantenimiento sirve para...",o:["Que la compu funcione bien","Que corra más lento","Instalar virus"],r:0},{p:"¿Cuál es un sistema operativo?",o:["Linux","Excel","Photoshop"],r:0}],
+13:[{p:"HTML sirve para...",o:["Estructurar la página","Dar estilos","Hacer cálculos"],r:0},{p:"CSS sirve para...",o:["Estructurar","Dar diseño y estilos","Guardar datos"],r:1},{p:"JavaScript sirve para...",o:["Interactividad","Colores","Imprimir"],r:0},{p:"El diseño responsive adapta la página a...",o:["Solo computadora","Celular y otros tamaños","Solo tablet"],r:1},{p:"Una app móvil es...",o:["Un programa para celular","Una página de texto","Un cable"],r:0}]
+};
+function quiz(){
+  var m=document.getElementById("mq").value,q=PREG[m]||[],c=document.getElementById("qz");
+  if(q.length===0){c.innerHTML='<p class="va">Esta materia todavía no tiene preguntas</p>';return;}
+  c.innerHTML='<div class="tj"><h2>5 preguntas · '+MAT[m]+'</h2></div>'+q.map(function(x,i){
+    return '<div class="qq"><div class="qn">Pregunta '+(i+1)+'</div><div class="qp">'+x.p+'</div>'+x.o.map(function(o,j){
+      return '<button class="op2" id="b'+i+'_'+j+'" onclick="resp('+i+','+j+','+x.r+')">'+o+'</button>';
+    }).join('')+'<div class="res" id="r'+i+'"></div></div>';
+  }).join('');
+}
+function resp(i,j,r){
+  var q=PREG[document.getElementById("mq").value][i];
+  for(var k=0;k<q.o.length;k++)document.getElementById("b"+i+"_"+k).classList.remove("ok","no");
+  document.getElementById("b"+i+"_"+j).classList.add(j===r?"ok":"no");
+  document.getElementById("b"+i+"_"+r).classList.add("ok");
+  var el=document.getElementById("r"+i);
+  el.textContent=j===r?"¡Correcto! ✅":"Casi — la respuesta correcta está en verde.";
+  el.className="res"+(j===r?"":" mal");
+}
+dibujar();cambiar();quiz();
+</script>
+</body>
+</html>
